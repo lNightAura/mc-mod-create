@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "flowerpoter",
+  "version": "${version}",
+  "name": "Flower poter",
+  "description": "Automatically places TNT Minecarts on rails and picks them with middle click.",
+  "authors": [
+    "NightAura"
+  ],
+  "contact": {
+    "sources": "https://github.com/lNightAura"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.nightaura.flowerpoter.client.FlowerPoterClient"
+    ],
+    "modmenu": [
+      "com.nightaura.flowerpoter.client.FlowerPoterModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": ">=17.0.0"
+  }
+}
