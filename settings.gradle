@@ -5,4 +5,4 @@ pluginManagement {
         mavenCentral()
     }
 }
-rootProject.name = 'Flower-poter'
+rootProject.name = 'flower-poter'
